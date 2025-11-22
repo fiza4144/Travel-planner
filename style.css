@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+header{
+    background-color: #fcc3c3;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header a{
+    max-width: 150px;
+    display: block;
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+.logo{
+    width: 100px;
+    font-weight: bold;
+    font-size: 30px;
+    font-family: "Times New Roman", Times, serif;
+    color: #333;
+    padding: 20px 10px;
+    margin-left: 30px;
+}  
+
+header ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 20px 10px;
+    gap: 20px;
+    font-size: 16px;
+    margin-right: 10px 30px;
+}
+
+.active {
+    color: #ff6600;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.btn-login{
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-signup{
+    background-color: #ff6600;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.language-select{
+    padding: 10px;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    cursor: pointer;/* Added missing slash */
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+    background-color: #ffffe0;
+    gap: 10px;
+}
+
+.hero-left{
+    padding: 0 20px;
+    margin-right: 30px;
+    flex: 1;
+    text-align: left;
+    margin-left: 50px;
+}
+
+.hero-subtitle{
+    font-size: 24px;
+    color: #666;
+    margin-bottom: 10px;
+    gap: 5px;
+}
+
+.hero-title{
+    font-size: 48px;
+    color: black;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.highlight-underline{
+    text-decoration: underline;
+    color: red;
+    text-underline-offset: 8px;
+}
+
+.hero-description{
+    font-size: 16px;
+    color: black;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn{
+    background-color: #ff6600;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 20px;
+}
+
+.btn-2{
+    background-color: #333;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+} 
+
